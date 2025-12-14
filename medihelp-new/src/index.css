@@ -1,0 +1,11 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-health-bg {
+    background-color: #f7f9fc;
+}
+.text-teal-primary {
+    color: #008080;
+}
